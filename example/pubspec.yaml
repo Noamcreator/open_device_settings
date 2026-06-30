@@ -1,0 +1,24 @@
+name: open_device_settings_example
+description: "Demonstrates how to use the open_device_settings plugin."
+publish_to: 'none'
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  open_device_settings:
+    path: ../
+
+dev_dependencies:
+  integration_test:
+    sdk: flutter
+  flutter_test:
+    sdk: flutter
+  
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

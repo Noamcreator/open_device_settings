@@ -1,0 +1,37 @@
+name: open_device_settings
+description: A Flutter plugin to open system settings panels (WiFi, Bluetooth, NFC, Display, etc.) on Android, iOS, Windows, macOS, and Linux.
+version: 1.0.0
+homepage: https://github.com/Noamcreator/open_device_settings
+repository: https://github.com/Noamcreator/open_device_settings
+issue_tracker: https://github.com/Noamcreator/open_device_settings/issues
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: '>=3.3.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  plugin_platform_interface: ^2.1.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: me.noam.open_device_settings
+        pluginClass: OpenDeviceSettingsPlugin
+      ios:
+        pluginClass: OpenDeviceSettingsPlugin
+        swiftPackageManager: true
+      windows:
+        pluginClass: OpenDeviceSettingsPluginCApi
+      macos:
+        pluginClass: OpenDeviceSettingsPlugin
+        swiftPackageManager: true
+      linux:
+        pluginClass: OpenDeviceSettingsPlugin

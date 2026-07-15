@@ -1,3 +1,6 @@
+## 1.0.1
+- Remove PrivacyInfo file in macOS for remove the warning in build.
+
 ## 1.0.0
 
 - Initial release.

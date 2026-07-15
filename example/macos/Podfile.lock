@@ -1,6 +1,6 @@
 PODS:
   - FlutterMacOS (1.0.0)
-  - open_device_settings (1.0.0):
+  - open_device_settings (1.0.1):
     - FlutterMacOS
 
 DEPENDENCIES:

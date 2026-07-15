@@ -16,15 +16,6 @@ more.
 - Check whether a settings panel is supported on the current platform.
 - Open top-level system settings.
 
-## Installation
-
-Add the dependency to `pubspec.yaml`:
-
-```yaml
-dependencies:
-  open_device_settings: ^1.0.0
-```
-
 Import the package in your Dart code:
 
 ```dart

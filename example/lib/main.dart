@@ -119,7 +119,7 @@ class _SettingsExplorerPageState extends State<SettingsExplorerPage> {
               showAboutDialog(
                 context: context,
                 applicationName: 'Open Settings Panel',
-                applicationVersion: '1.0.0',
+                applicationVersion: '1.0.1',
                 children: [
                   const Text('Test and explore native settings shortcuts on Android and Windows.'),
                 ],

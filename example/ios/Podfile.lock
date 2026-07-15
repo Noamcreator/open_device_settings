@@ -2,7 +2,7 @@ PODS:
   - Flutter (1.0.0)
   - integration_test (0.0.1):
     - Flutter
-  - open_device_settings (1.0.0):
+  - open_device_settings (1.0.1):
     - Flutter
 
 DEPENDENCIES:
